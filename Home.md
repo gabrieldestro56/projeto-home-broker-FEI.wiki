@@ -8,7 +8,7 @@
 
 > Linha adicional de texto informativo sobre o que o projeto faz.
 
-### Ajustes e melhorias
+## 📌 Ajustes e melhorias
 
 O projeto está em desenvolvimento e as próximas atualizações serão voltadas para as seguintes tarefas:
 
