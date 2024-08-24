@@ -1,5 +1,3 @@
-# Home Broker
-
 ![GitHub repo size](https://img.shields.io/github/repo-size/gabrieldestro56/projeto-home-broker-FEI?style=for-the-badge)
 ![GitHub language count](https://img.shields.io/github/languages/count/gabrieldestro56/projeto-home-broker-FEI?style=for-the-badge)
 ![GitHub forks](https://img.shields.io/github/forks/gabrieldestro56/projeto-home-broker-FEI?style=for-the-badge)
