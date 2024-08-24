@@ -162,7 +162,7 @@
 
 <table>
 <tr>
-<td><b>RNF01</b></td> <td> O sistema deve ser desenvolvido utilizando React e Next.js para o frontend e CockroachDB para o backend.</td>
+<td><b>RNF01</b></td> <td> O sistema deve ser desenvolvido utilizando React para o frontend e Electron para o backend.</td>
 </tr>
 <tr>
 <td><b>RNF02</b></td> <td> O sistema deve utilizar API's da B3 para fornecer os dados de ações e investimentos.</td>
