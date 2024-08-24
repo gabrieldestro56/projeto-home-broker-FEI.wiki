@@ -8,6 +8,24 @@
 
 > Linha adicional de texto informativo sobre o que o projeto faz.
 
+## 📜 Sobre o Projeto
+
+O **Home Broker** é um sistema desenvolvido como parte de um projeto de modelagem de software. Este sistema visa fornecer uma plataforma para a negociação de ações e outros ativos financeiros, permitindo aos usuários realizar operações de compra e venda com facilidade e segurança.
+
+### Funcionalidades
+
+- 📈 **Visualização em Tempo Real**: Acompanhe os preços reais de ações e outros ativos fornecidos pela B3 .
+- 🔄 **Execução de Ordens**: Realize ordens de compra e venda com alta precisão.
+- 📊 **Relatórios e Análises**: Acesse relatórios detalhados e análises para auxiliar na tomada de decisões.
+- 🔒 **Segurança**: Garantia de segurança das transações e dados dos usuários.
+
+### Tecnologias Utilizadas
+
+- **Frontend**: React JS, CSS3
+- **Backend**: Electron JS
+- **Banco de Dados**: 
+- **Outras**: 
+
 ## 📌 Ajustes e melhorias
 
 O projeto está em desenvolvimento, as próximas atualizações serão voltadas para as seguintes tarefas:
