@@ -9,7 +9,7 @@
 <td><b>RF02</b></td> <td>O sistema deve permitir que o usuário faça login utilizando e-mail e senha.</td>
 </tr>
 <tr>
-<td><b>RF03</b></td> <td>O sistema deve bloquear o acesso do usuário após n tentativas de login sem sucesso.</td>
+<td><b>RF03</b></td> <td>O sistema deve bloquear o acesso do usuário após 5 tentativas de login sem sucesso.</td>
 </tr>
 <tr>
 <td><b>RF04</b></td> <td>O sistema deve permitir a liberação de cadastro somente após conferência e validação da documentação do usuário.</td>
