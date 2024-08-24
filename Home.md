@@ -10,7 +10,7 @@
 
 ## 📌 Ajustes e melhorias
 
-O projeto está em desenvolvimento e as próximas atualizações serão voltadas para as seguintes tarefas:
+O projeto está em desenvolvimento, as próximas atualizações serão voltadas para as seguintes tarefas:
 
 - [x] Tarefa 1
 - [x] Tarefa 2
