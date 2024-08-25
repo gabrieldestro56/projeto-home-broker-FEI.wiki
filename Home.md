@@ -30,11 +30,12 @@ O **Home Broker** é um sistema desenvolvido como parte de um projeto de modelag
 
 O projeto está em desenvolvimento, as próximas atualizações serão voltadas para as seguintes tarefas:
 
-- [x] Tarefa 1
-- [x] Tarefa 2
-- [x] Tarefa 3
-- [ ] Tarefa 4
-- [ ] Tarefa 5
+- [x] Elicitação de Requisitos
+- [x] Fluxo de Atividades - Autenticação
+- [ ] Fluxo de Atividades - Ordens de Compra 
+- [ ] Fluxo de Atividades - Ordens de Venda
+- [ ] Fluxo de Atividades - Carteira de Ações
+- [ ] Fluxo de Atividades - Outras Funcionalidades
 
 ## 💻 Pré-requisitos
 
