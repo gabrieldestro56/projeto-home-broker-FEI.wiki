@@ -8,7 +8,8 @@
 
 O Home Broker **SoyTrade** é um sistema desenvolvido como parte de um projeto de modelagem de software. Este sistema visa fornecer uma plataforma para a negociação de ações e outros ativos financeiros, permitindo aos usuários realizar operações de compra e venda com facilidade e segurança.
 
-<img src="https://github.com/user-attachments/assets/97cf3552-b871-4300-9ccf-fb55ef5c60bd" width="500"></img>
+<img src="https://github.com/user-attachments/assets/8852e85b-1cc5-473a-8455-4966e9f2fb4d" width="500"></img>
+
 
 > Linha adicional de texto informativo sobre o que o projeto faz.
 
