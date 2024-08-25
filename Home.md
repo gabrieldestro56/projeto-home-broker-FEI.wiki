@@ -6,7 +6,7 @@
 
 ## 📜 Sobre o Projeto
 
-O **Home Broker** é um sistema desenvolvido como parte de um projeto de modelagem de software. Este sistema visa fornecer uma plataforma para a negociação de ações e outros ativos financeiros, permitindo aos usuários realizar operações de compra e venda com facilidade e segurança.
+O Home Broker **SoyTrade** é um sistema desenvolvido como parte de um projeto de modelagem de software. Este sistema visa fornecer uma plataforma para a negociação de ações e outros ativos financeiros, permitindo aos usuários realizar operações de compra e venda com facilidade e segurança.
 
 <img src="https://github.com/user-attachments/assets/97cf3552-b871-4300-9ccf-fb55ef5c60bd" width="500"></img>
 
@@ -38,9 +38,9 @@ Antes de começar, verifique se você atendeu aos seguintes requisitos:
 - Você tem uma máquina `<Windows / Linux / Mac>`. Indique qual sistema operacional é compatível / não compatível.
 - Você leu `<guia / link / documentação_relacionada_ao_projeto>`.
 
-## 🚀 Instalando <nome_do_projeto>
+## 🚀 Instalando o SoyTrade
 
-Para instalar o <nome_do_projeto>, siga estas etapas:
+Para instalar o Home Broker SoyTrade, siga estas etapas:
 
 Linux e macOS:
 
@@ -54,9 +54,9 @@ Windows:
 <comando_de_instalação>
 ```
 
-## ☕ Usando <nome_do_projeto>
+## ☕ Usando o SoyTrade
 
-Para usar <nome_do_projeto>, siga estas etapas:
+Para usar o Home Broker SoyTrade, siga estas etapas:
 
 ```
 <exemplo_de_uso>
