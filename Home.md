@@ -11,7 +11,7 @@ O Home Broker **SoyTrade** é um sistema desenvolvido como parte de um projeto d
 <img src="https://github.com/user-attachments/assets/8852e85b-1cc5-473a-8455-4966e9f2fb4d" width="500"></img>
 
 
-> Linha adicional de texto informativo sobre o que o projeto faz.
+> Conheça o novo sistema de trade da Soy Stocks S²
 
 ### 🔍 Funcionalidades
 
