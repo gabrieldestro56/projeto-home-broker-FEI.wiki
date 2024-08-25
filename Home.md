@@ -19,13 +19,6 @@ O **Home Broker** é um sistema desenvolvido como parte de um projeto de modelag
 - 📊 **Relatórios e Análises**: Acesse relatórios detalhados e análises para auxiliar na tomada de decisões.
 - 🔒 **Segurança**: Garantia de segurança das transações e dados dos usuários.
 
-### Tecnologias Utilizadas
-
-- **Frontend**: React JS, CSS3
-- **Backend**: Electron JS
-- **Banco de Dados**: 
-- **Outras**: 
-
 ## 📌 Ajustes e melhorias
 
 O projeto está em desenvolvimento, as próximas atualizações serão voltadas para as seguintes tarefas:
