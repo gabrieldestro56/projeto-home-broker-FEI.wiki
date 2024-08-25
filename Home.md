@@ -4,7 +4,7 @@
 ![Bitbucket open issues](https://img.shields.io/bitbucket/issues/gabrieldestro56/projeto-home-broker-FEI?style=for-the-badge)
 ![Bitbucket open pull requests](https://img.shields.io/bitbucket/pr-raw/gabrieldestro56/projeto-home-broker-FEI?style=for-the-badge)
 
-<img src="imagem.png" alt="Exemplo imagem">
+<img src="https://github.com/user-attachments/assets/97cf3552-b871-4300-9ccf-fb55ef5c60bd" width="500"></img>
 
 > Linha adicional de texto informativo sobre o que o projeto faz.
 
