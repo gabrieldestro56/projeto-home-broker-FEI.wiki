@@ -25,11 +25,11 @@
 </tr>
 
 <tr>
-<td>Vizualizar Ações</td><td></td>
+<td>Visualizar Ações</td><td></td>
 </tr>
 
 <tr>
-<td>Vizualizar Guia do Iniciante</td><td></td>
+<td>Visualizar Guia do Iniciante</td><td></td>
 </tr>
 
 <table>
