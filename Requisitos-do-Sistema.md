@@ -24,23 +24,23 @@
 <td><b>RF07</b></td> <td>O sistema deve permitir que o usuário modifique suas informações cadastrais.</td>
 </tr>
 <tr>
-<td><b>RF45</b></td> <td>O sistema deve enviar alertas por SMS ou e-mail quando o acesso for bloqueado por excesso de tentativas.</td>
+<td><b>RF08</b></td> <td>O sistema deve enviar alertas por SMS ou e-mail quando o acesso for bloqueado por excesso de tentativas.</td>
 </tr>
 <tr>
-<td><b>RF46</b></td> <td>O sistema deve exibir a data e hora do último login do usuário.</td>
+<td><b>RF09</b></td> <td>O sistema deve exibir a data e hora do último login do usuário.</td>
 </tr>
 </table>
 
 ### Carregar Carteira
 <table>
 <tr>
-<td><b>RF047</b></td> <td>O sistema deve permitir que o usuário carregue sua carteira utilizando apenas cartões de débito ou crédito.</td>
+<td><b>RF10</b></td> <td>O sistema deve permitir que o usuário carregue sua carteira utilizando apenas cartões de débito ou crédito.</td>
 </tr>
 <tr>
-<td><b>RF048</b></td> <td>O sistema deve permitir que o usuário salve apenas um cartão de pagamento em sua conta.</td>
+<td><b>RF11</b></td> <td>O sistema deve permitir que o usuário salve apenas um cartão de pagamento em sua conta.</td>
 </tr>
 <tr>
-<td><b>RF049</b></td> <td>O sistema deve permitir que o usuário exclua ou edite o cartão de pagamento salvo em sua conta.</td>
+<td><b>RF12</b></td> <td>O sistema deve permitir que o usuário exclua ou edite o cartão de pagamento salvo em sua conta.</td>
 </tr>
 </table>
 
