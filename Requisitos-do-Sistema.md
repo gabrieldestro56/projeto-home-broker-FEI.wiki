@@ -73,6 +73,12 @@
 <tr>
 <td><b>RF16</b></td> <td>O sistema deve permitir o envio de ordens de compra com gatilho.</td>
 </tr>
+<tr>
+<td><b>RF30</b></td> <td>O sistema deve permitir a compra de ações fracionadas ou em lotes automaticamente.</td>
+</tr>
+<tr>
+<td><b>RF42</b></td> <td>O sistema deve permitir a simulação de opções de compra e venda.</td>
+</tr>
 </table>
 
 ### Ordens de Venda
@@ -104,6 +110,9 @@
 <tr>
 <td><b>RF25</b></td> <td>O sistema deve permitir o envio de ordens de venda com gatilho.</td>
 </tr>
+<tr>
+<td><b>RF31</b></td> <td>O sistema deve permitir a venda de ações fracionadas ou em lotes automaticamente.</td>
+</tr>
 </table>
 
 ### Carteira de Ações
@@ -121,47 +130,38 @@
 <td><b>RF29</b></td> <td>O sistema deve permitir a criação de grupos de ações na carteira.</td>
 </tr>
 <tr>
-<td><b>RF30</b></td> <td>O sistema deve permitir a compra de ações fracionadas ou em lotes automaticamente.</td>
-</tr>
-<tr>
-<td><b>RF31</b></td> <td>O sistema deve permitir a venda de ações fracionadas ou em lotes automaticamente.</td>
-</tr>
-<tr>
-<td><b>RF32</b></td> <td>O sistema deve emitir um aviso caso o cliente esteja negociando no mercado fracionário.</td>
-</tr>
-<tr>
 <td><b>RF33</b></td> <td>O sistema deve permitir a visualização do extrato das ações, com todos os negócios realizados em um determinado período.</td>
 </tr>
 <tr>
 <td><b>RF34</b></td> <td>O sistema deve permitir a visualização da cotação atual das ações na carteira.</td>
 </tr>
 <tr>
-<td><b>RF35</b></td> <td>O sistema deve permitir a personalização da visualização das cotações pelo usuário.</td>
+<td><b>RF36</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para ações na carteira.</td>
 </tr>
 </table>
 
-### Outras Funcionalidades
+### Vizualização das Ações
 <table>
 <tr>
-<td><b>RF36</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para ações na carteira.</td>
-</tr>
-<tr>
-<td><b>RF37</b></td> <td>O sistema deve exibir as maiores altas e baixas do mercado.</td>
+<td><b>RF40</b></td> <td>O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS.</td>
 </tr>
 <tr>
 <td><b>RF38</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para as ações com maior alta ou maior baixa.</td>
 </tr>
 <tr>
+<td><b>RF32</b></td> <td>O sistema deve emitir um aviso caso o cliente esteja negociando no mercado fracionário.</td>
+</tr>
+<tr>
+<td><b>RF37</b></td> <td>O sistema deve exibir as maiores altas e baixas do mercado.</td>
+</tr>
+<tr>
+<td><b>RF35</b></td> <td>O sistema deve permitir a personalização da visualização das cotações pelo usuário.</td>
+</tr>
+<tr>
 <td><b>RF39</b></td> <td>O sistema deve sugerir compras e vendas personalizadas para o usuário.</td>
 </tr>
 <tr>
-<td><b>RF40</b></td> <td>O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS.</td>
-</tr>
-<tr>
 <td><b>RF41</b></td> <td>O sistema deve incluir um "guia do iniciante" para novos usuários.</td>
-</tr>
-<tr>
-<td><b>RF42</b></td> <td>O sistema deve permitir a simulação de opções de compra e venda.</td>
 </tr>
 <tr>
 <td><b>RF43</b></td> <td>O sistema deve apresentar gráficos intraday e históricos das ações.</td>
