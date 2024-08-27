@@ -31,7 +31,7 @@
 </tr>
 </table>
 
-### Carregamento da Carteira
+### Carregar Saldo
 <table>
 <tr>
 <td><b>RF047</b></td> <td>O sistema deve permitir que o usuário carregue sua carteira utilizando apenas cartões de débito ou crédito.</td>
