@@ -6,7 +6,7 @@
 <td><b>RF01</b></td> <td>O sistema deve solicitar informações pessoais do usuário para cadastro (Nome completo, CPF, telefone, e-mail, senha).</td>
 </tr>
 <tr>
-<td><b>RF02</b></td> <td>O sistema deve permitir que o usuário faça login utilizando e-mail e senha.</td>
+<td><b>RF02</b></td> <td>O sistema deve permitir que o usuário faça login utilizando e-mail ou (CPF) e senha.</td>
 </tr>
 <tr>
 <td><b>RF03</b></td> <td>O sistema deve bloquear o acesso do usuário após 5 tentativas de login sem sucesso.</td>
