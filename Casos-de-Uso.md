@@ -34,6 +34,18 @@
 </tr>
 
 <tr>
+<td>Simular Ordens</td><td></td>
+</tr>
+
+<tr>
+<td>Editar Dados do Perfil</td><td></td>
+</tr>
+
+<tr>
+<td>Recuperar Senha</td><td></td>
+</tr>
+
+<tr>
 <td>Visualizar Guia do Iniciante</td><td></td>
 </tr>
 
