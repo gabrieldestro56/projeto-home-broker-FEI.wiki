@@ -140,7 +140,7 @@
 </tr>
 </table>
 
-### Vizualização das Ações
+### Visualização das Ações
 <table>
 <tr>
 <td><b>RF40</b></td> <td>O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS.</td>
