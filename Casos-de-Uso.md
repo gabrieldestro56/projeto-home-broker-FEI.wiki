@@ -42,10 +42,6 @@
 </tr>
 
 <tr>
-<td>Recuperar Senha</td><td></td>
-</tr>
-
-<tr>
 <td>Visualizar Guia do Iniciante</td><td></td>
 </tr>
 
