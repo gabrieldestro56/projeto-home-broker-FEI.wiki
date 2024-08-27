@@ -31,6 +31,19 @@
 </tr>
 </table>
 
+### Carregamento da Carteira
+<table>
+<tr>
+<td><b>RF047</b></td> <td>O sistema deve permitir que o usuário carregue sua carteira utilizando apenas cartões de débito ou crédito.</td>
+</tr>
+<tr>
+<td><b>RF048</b></td> <td>O sistema deve permitir que o usuário salve apenas um cartão de pagamento em sua conta.</td>
+</tr>
+<tr>
+<td><b>RF049</b></td> <td>O sistema deve permitir que o usuário exclua ou edite o cartão de pagamento salvo em sua conta.</td>
+</tr>
+</table>
+
 ### Ordens de Compra
 <table>
 <tr>
