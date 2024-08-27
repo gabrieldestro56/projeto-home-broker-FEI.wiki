@@ -1,3 +1,8 @@
+# **Diagrama**
+
+<img src="https://github.com/user-attachments/assets/29e86b4b-c2aa-46c4-9bc3-3a561389e5af" width="700">
+
+
 # **Tabela de Associação**
 
 <table>
