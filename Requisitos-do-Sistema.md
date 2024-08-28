@@ -47,127 +47,127 @@
 ### Ordens de Compra
 <table>
 <tr>
-<td><b>RF08</b></td> <td>O sistema deve permitir o envio de ordens de compra (OC) de ações.</td>
+<td><b>RF13</b></td> <td>O sistema deve permitir o envio de ordens de compra (OC) de ações.</td>
 </tr>
 <tr>
-<td><b>RF09</b></td> <td>O sistema deve permitir o cancelamento de ordens de compra.</td>
+<td><b>RF14</b></td> <td>O sistema deve permitir o cancelamento de ordens de compra.</td>
 </tr>
 <tr>
-<td><b>RF10</b></td> <td>O sistema deve permitir a modificação de ordens de compra.</td>
+<td><b>RF15</b></td> <td>O sistema deve permitir a modificação de ordens de compra.</td>
 </tr>
 <tr>
-<td><b>RF11</b></td> <td>O sistema deve permitir a consulta do status de ordens de compra.</td>
+<td><b>RF16</b></td> <td>O sistema deve permitir a consulta do status de ordens de compra.</td>
 </tr>
 <tr>
-<td><b>RF12</b></td> <td>O sistema deve permitir o envio de ordens de compra por quantidade de ações ou valor financeiro.</td>
+<td><b>RF17</b></td> <td>O sistema deve permitir o envio de ordens de compra por quantidade de ações ou valor financeiro.</td>
 </tr>
 <tr>
-<td><b>RF13</b></td> <td>O sistema deve permitir a consulta do histórico de ordens de compra.</td>
+<td><b>RF18</b></td> <td>O sistema deve permitir a consulta do histórico de ordens de compra.</td>
 </tr>
 <tr>
-<td><b>RF14</b></td> <td>O sistema deve permitir o envio de ordens de compra a mercado.</td>
+<td><b>RF19</b></td> <td>O sistema deve permitir o envio de ordens de compra a mercado.</td>
 </tr>
 <tr>
-<td><b>RF15</b></td> <td>O sistema deve permitir a visualização de ordens de compra relacionadas à ação selecionada.</td>
+<td><b>RF20</b></td> <td>O sistema deve permitir a visualização de ordens de compra relacionadas à ação selecionada.</td>
 </tr>
 <tr>
-<td><b>RF16</b></td> <td>O sistema deve permitir o envio de ordens de compra com gatilho.</td>
+<td><b>RF21</b></td> <td>O sistema deve permitir o envio de ordens de compra com gatilho.</td>
 </tr>
 <tr>
-<td><b>RF30</b></td> <td>O sistema deve permitir a compra de ações fracionadas ou em lotes automaticamente.</td>
+<td><b>RF22</b></td> <td>O sistema deve permitir a compra de ações fracionadas ou em lotes automaticamente.</td>
 </tr>
 <tr>
-<td><b>RF42</b></td> <td>O sistema deve permitir a simulação de opções de compra e venda.</td>
+<td><b>RF23</b></td> <td>O sistema deve permitir a simulação de opções de compra e venda.</td>
 </tr>
 </table>
 
 ### Ordens de Venda
 <table>
 <tr>
-<td><b>RF17</b></td> <td>O sistema deve permitir o envio de ordens de venda (OV) de ações.</td>
+<td><b>RF24</b></td> <td>O sistema deve permitir o envio de ordens de venda (OV) de ações.</td>
 </tr>
 <tr>
-<td><b>RF18</b></td> <td>O sistema deve permitir o cancelamento de ordens de venda.</td>
+<td><b>RF25</b></td> <td>O sistema deve permitir o cancelamento de ordens de venda.</td>
 </tr>
 <tr>
-<td><b>RF19</b></td> <td>O sistema deve permitir a modificação de ordens de venda.</td>
+<td><b>RF26</b></td> <td>O sistema deve permitir a modificação de ordens de venda.</td>
 </tr>
 <tr>
-<td><b>RF20</b></td> <td>O sistema deve permitir a consulta do status de ordens de venda.</td>
+<td><b>RF27</b></td> <td>O sistema deve permitir a consulta do status de ordens de venda.</td>
 </tr>
 <tr>
-<td><b>RF21</b></td> <td>O sistema deve permitir o envio de ordens de venda por quantidade de ações ou valor financeiro.</td>
+<td><b>RF28</b></td> <td>O sistema deve permitir o envio de ordens de venda por quantidade de ações ou valor financeiro.</td>
 </tr>
 <tr>
-<td><b>RF22</b></td> <td>O sistema deve permitir a consulta do histórico de ordens de venda.</td>
+<td><b>RF29</b></td> <td>O sistema deve permitir a consulta do histórico de ordens de venda.</td>
 </tr>
 <tr>
-<td><b>RF23</b></td> <td>O sistema deve permitir o envio de ordens de venda a mercado.</td>
+<td><b>RF30</b></td> <td>O sistema deve permitir o envio de ordens de venda a mercado.</td>
 </tr>
 <tr>
-<td><b>RF24</b></td> <td>O sistema deve permitir a visualização de ordens de venda relacionadas à ação selecionada.</td>
+<td><b>RF31</b></td> <td>O sistema deve permitir a visualização de ordens de venda relacionadas à ação selecionada.</td>
 </tr>
 <tr>
-<td><b>RF25</b></td> <td>O sistema deve permitir o envio de ordens de venda com gatilho.</td>
+<td><b>RF32</b></td> <td>O sistema deve permitir o envio de ordens de venda com gatilho.</td>
 </tr>
 <tr>
-<td><b>RF31</b></td> <td>O sistema deve permitir a venda de ações fracionadas ou em lotes automaticamente.</td>
+<td><b>RF33</b></td> <td>O sistema deve permitir a venda de ações fracionadas ou em lotes automaticamente.</td>
 </tr>
 </table>
 
 ### Carteira de Ações
 <table>
 <tr>
-<td><b>RF26</b></td> <td>O sistema deve permitir a visualização da carteira de ações do usuário.</td>
+<td><b>RF34</b></td> <td>O sistema deve permitir a visualização da carteira de ações do usuário.</td>
 </tr>
 <tr>
-<td><b>RF27</b></td> <td>O sistema deve permitir o envio de ordens de compra e venda diretamente da tela de carteira do cliente.</td>
+<td><b>RF35</b></td> <td>O sistema deve permitir o envio de ordens de compra e venda diretamente da tela de carteira do cliente.</td>
 </tr>
 <tr>
-<td><b>RF28</b></td> <td>O sistema deve permitir o agrupamento de ações na carteira.</td>
+<td><b>RF36</b></td> <td>O sistema deve permitir o agrupamento de ações na carteira.</td>
 </tr>
 <tr>
-<td><b>RF29</b></td> <td>O sistema deve permitir a criação de grupos de ações na carteira.</td>
+<td><b>RF37</b></td> <td>O sistema deve permitir a criação de grupos de ações na carteira.</td>
 </tr>
 <tr>
-<td><b>RF33</b></td> <td>O sistema deve permitir a visualização do extrato das ações, com todos os negócios realizados em um determinado período.</td>
+<td><b>RF38</b></td> <td>O sistema deve permitir a visualização do extrato das ações, com todos os negócios realizados em um determinado período.</td>
 </tr>
 <tr>
-<td><b>RF34</b></td> <td>O sistema deve permitir a visualização da cotação atual das ações na carteira.</td>
+<td><b>RF39</b></td> <td>O sistema deve permitir a visualização da cotação atual das ações na carteira.</td>
 </tr>
 <tr>
-<td><b>RF36</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para ações na carteira.</td>
+<td><b>RF40</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para ações na carteira.</td>
 </tr>
 </table>
 
 ### Visualização das Ações
 <table>
 <tr>
-<td><b>RF40</b></td> <td>O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS.</td>
+<td><b>RF41</b></td> <td>O sistema deve permitir a configuração de alertas de cotação por e-mail ou SMS.</td>
 </tr>
 <tr>
-<td><b>RF38</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para as ações com maior alta ou maior baixa.</td>
+<td><b>RF42</b></td> <td>O sistema deve incluir um botão de "negócio rápido" para as ações com maior alta ou maior baixa.</td>
 </tr>
 <tr>
-<td><b>RF32</b></td> <td>O sistema deve emitir um aviso caso o cliente esteja negociando no mercado fracionário.</td>
+<td><b>RF43</b></td> <td>O sistema deve emitir um aviso caso o cliente esteja negociando no mercado fracionário.</td>
 </tr>
 <tr>
-<td><b>RF37</b></td> <td>O sistema deve exibir as maiores altas e baixas do mercado.</td>
+<td><b>RF44</b></td> <td>O sistema deve exibir as maiores altas e baixas do mercado.</td>
 </tr>
 <tr>
-<td><b>RF35</b></td> <td>O sistema deve permitir a personalização da visualização das cotações pelo usuário.</td>
+<td><b>RF45</b></td> <td>O sistema deve permitir a personalização da visualização das cotações pelo usuário.</td>
 </tr>
 <tr>
-<td><b>RF39</b></td> <td>O sistema deve sugerir compras e vendas personalizadas para o usuário.</td>
+<td><b>RF46</b></td> <td>O sistema deve sugerir compras e vendas personalizadas para o usuário.</td>
 </tr>
 <tr>
-<td><b>RF41</b></td> <td>O sistema deve incluir um "guia do iniciante" para novos usuários.</td>
+<td><b>RF47</b></td> <td>O sistema deve incluir um "guia do iniciante" para novos usuários.</td>
 </tr>
 <tr>
-<td><b>RF43</b></td> <td>O sistema deve apresentar gráficos intraday e históricos das ações.</td>
+<td><b>RF48</b></td> <td>O sistema deve apresentar gráficos intraday e históricos das ações.</td>
 </tr>
 <tr>
-<td><b>RF44</b></td> <td>O sistema deve apresentar as informações das ações, como valor atual, abertura, fechamento anterior, máximo e mínimo.</td>
+<td><b>RF49</b></td> <td>O sistema deve apresentar as informações das ações, como valor atual, abertura, fechamento anterior, máximo e mínimo.</td>
 </tr>
 </table>
 
@@ -175,9 +175,9 @@
 
 <table>
 <tr>
-<td><b>RNF01</b></td> <td> O sistema deve ser desenvolvido utilizando React para o frontend e Electron para o backend.</td>
+<td><b>RNF01</b></td> <td>O sistema deve ser desenvolvido utilizando React para o frontend e Electron para o backend.</td>
 </tr>
 <tr>
-<td><b>RNF02</b></td> <td> O sistema deve utilizar API's da B3 para fornecer os dados de ações e investimentos.</td>
+<td><b>RNF02</b></td> <td>O sistema deve utilizar API's da B3 para fornecer os dados de ações e investimentos.</td>
 </tr>
 </table>
