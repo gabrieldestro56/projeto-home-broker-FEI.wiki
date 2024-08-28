@@ -25,6 +25,7 @@ O Home Broker **SoyTrade** é um sistema desenvolvido como parte de um projeto d
 O projeto está em desenvolvimento, as próximas atualizações serão voltadas para as seguintes tarefas:
 
 - [x] Elicitação de Requisitos
+- [x] Casos de Uso
 - [x] Fluxo de Atividades - Autenticação
 - [ ] Fluxo de Atividades - Ordens de Compra 
 - [ ] Fluxo de Atividades - Ordens de Venda
