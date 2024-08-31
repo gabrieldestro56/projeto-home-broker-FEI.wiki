@@ -1,6 +1,6 @@
 # **Diagrama**
 
-<img src="https://github.com/user-attachments/assets/685be579-a43d-4007-9db1-9daa8afc5920" width="700">
+<img src="https://github.com/user-attachments/assets/68c6924e-1c81-40f4-8a23-f88ff108481c" width="700">
 
 # **Tabela de Associação**
 
