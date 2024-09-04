@@ -26,6 +26,7 @@ O projeto está em desenvolvimento, as próximas atualizações serão voltadas 
 
 - [x] Elicitação de Requisitos
 - [x] Casos de Uso
+- [x] Diagrama de Classes
 - [x] Fluxo de Atividades - Autenticação
 - [ ] Fluxo de Atividades - Ordens de Compra 
 - [ ] Fluxo de Atividades - Ordens de Venda
