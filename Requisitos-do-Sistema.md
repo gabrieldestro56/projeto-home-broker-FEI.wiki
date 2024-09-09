@@ -31,7 +31,7 @@
 </tr>
 </table>
 
-### Carregar Carteira
+### Adicionar Fundos
 <table>
 <tr>
 <td><b>RF10</b></td> <td>O sistema deve permitir que o usuário carregue sua carteira utilizando apenas cartões de débito ou crédito.</td>
