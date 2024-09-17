@@ -1,1 +1,1 @@
-![Classe UML](https://github.com/user-attachments/assets/947eb7da-d459-4465-84f5-6159985f4bb6)
+![Classe UML (2)](https://github.com/user-attachments/assets/cdd2614d-5407-43e4-9e03-09e896caa2a0)
