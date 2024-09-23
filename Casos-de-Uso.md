@@ -61,7 +61,7 @@
 </tr>
 <tr>
     <td>Função</td>
-    <td>Validar o cadastro de um usuário no sistema.</td>
+    <td>Permitir que o usuário faça seu cadastro e acesse o sistema.</td>
 </tr>
 <tr>
     <td>Atores</td>
@@ -69,11 +69,11 @@
 </tr>
 <tr>
     <td>Pré-Condição</td>
-    <td>O usuário não deve possuir um cadastro ativo no sistema.</td>
+    <td>-</td>
 </tr>
 <tr>
     <td>Pós-Condição</td>
-    <td>O usuário tem o cadastro efetuado com sucesso.</td>
+    <td>O usuário está cadastrado e tem acesso liberado ao sistema.</td>
 </tr>
 <tr>
     <td>Fluxo Principal</td>
@@ -88,15 +88,24 @@
 </tr>
 <tr>
     <td>Fluxo Alternativo</td>
-    <td>-</td>
+    <td>
+        <b>A1: Informações inválidas</b><br>
+        Repetir os passos 1 a 4 do fluxo principal;<br>
+        5. O sistema não invalida as informações recebidas do usuário; e<br>
+        6. O sistema notifica o usuário sobre as informações inválidas;<br>
+        7. O sistema volta a solicitar as informações ao usuário.<br><br>
+        <b>A2: CPF já cadastrado</b><br>
+        Repetir os passos 1 a 4 do fluxo principal;<br>
+        5. O sistema identifica que o CPF do usuário já está cadastrado;<br>
+        6. O sistema notifica alertando que já existe uma conta com esse CPF;<br>
+        7. O sistema redireciona o usuário a tela de login.<br>
+
+    </td>
 </tr>
 <tr>
     <td>Fluxo de Exceção</td>
     <td>
-        Repetir os passos 1 a 4 do fluxo principal;<br>
-        5. O sistema não invalida as informações recebidas do usuário; e<br>
-        6. O sistema notifica o usuário sobre as informações inválidas;<br>
-        7. O sistema volta a solicitar as informações ao usuário.
+        -
     </td>
 </tr>
 </table>
