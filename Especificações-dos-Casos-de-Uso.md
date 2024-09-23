@@ -252,3 +252,71 @@
         </td>
     </tr>
 </table>
+
+## Realizar Ordens
+
+<table border="1">
+    <tr>
+        <td><b>Caso de Uso</b></td>
+        <td><b>Descrição</b></td>
+    </tr>
+    <tr>
+        <td>Identificador</td>
+        <td>UC_05 - Realizar Ordens</td>
+    </tr>
+    <tr>
+        <td>Função</td>
+        <td>Permitir que o usuário envie, cancele, modifique e consulte ordens de compra e venda de ações.</td>
+    </tr>
+    <tr>
+        <td>Atores</td>
+        <td>Usuário, Sistema</td>
+    </tr>
+    <tr>
+        <td>Pré-Condições</td>
+        <td>O usuário deve estar autenticado no sistema e possuir saldo suficiente para a operação.</td>
+    </tr>
+    <tr>
+        <td>Pós-Condições</td>
+        <td>As ordens de compra ou venda são processadas conforme solicitado.</td>
+    </tr>
+    <tr>
+        <td>Fluxo Principal</td>
+        <td>
+            1. O usuário acessa a área de "Ordens de Compra" ou "Ordens de Venda";<br>
+            2. O sistema solicita o tipo de ordem (compra ou venda);<br>
+            3. O usuário escolhe entre enviar uma ordem a mercado, por quantidade, valor ou com gatilho;<br>
+            4. O usuário preenche as informações necessárias (ações, quantidade, valor, etc.);<br>
+            5. O usuário confirma a ordem;<br>
+            6. O sistema processa a ordem e confirma o envio;<br>
+            7. O sistema permite que o usuário consulte o status da ordem e seu histórico.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo Alternativo</td>
+        <td>
+            <b>A1: Cancelamento de Ordem</b><br>
+            1. O usuário acessa a lista de ordens pendentes;<br>
+            2. O usuário seleciona uma ordem para cancelamento;<br>
+            3. O sistema confirma o cancelamento da ordem e atualiza a lista.<br><br>
+            <p>
+            <b>A2: Modificação de Ordem</b><br>
+            1. O usuário acessa a lista de ordens pendentes;<br>
+            2. O usuário seleciona uma ordem para modificação;<br>
+            3. O sistema permite que o usuário altere as informações da ordem;<br>
+            4. O usuário confirma as alterações e o sistema processa a modificação.<br><br>
+            <p>
+            <b>A3: Consulta de Histórico</b><br>
+            1. O usuário seleciona a opção de consultar histórico;<br>
+            2. O sistema exibe o histórico de ordens de compra e venda realizadas.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo de Exceção</td>
+        <td>
+           -
+        </td>
+    </tr>
+</table>
+
+## 
