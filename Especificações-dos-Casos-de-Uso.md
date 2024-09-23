@@ -414,7 +414,6 @@
             5. O sistema permite que o usuário configure alertas de cotação via e-mail ou SMS;<br>
             6. O sistema sugere compras e vendas personalizadas com base no perfil do usuário;<br>
             7. O sistema exibe as maiores altas e baixas do mercado e inclui um botão de "negócio rápido" para essas ações;<br>
-            
         </td>
     </tr>
     <tr>
