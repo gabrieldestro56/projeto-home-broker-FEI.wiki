@@ -46,3 +46,57 @@
 </tr>
 
 <table>
+
+
+# Especificações
+
+<table border="1">
+<tr>
+    <td><b>Caso de Uso</b></td>
+    <td><b>Descrição</b></td>
+</tr>
+<tr>
+    <td>Identificador</td>
+    <td>UC_01 Realizar Cadastro</td>
+</tr>
+<tr>
+    <td>Função</td>
+    <td>Validar o cadastro de um usuário no sistema.</td>
+</tr>
+<tr>
+    <td>Atores</td>
+    <td>Usuário</td>
+</tr>
+<tr>
+    <td>Pré-Condição</td>
+    <td>O usuário não pode ter um cadastro ativo no sistema.</td>
+</tr>
+<tr>
+    <td>Pós-Condição</td>
+    <td>O usuário tem o cadastro efetuado com sucesso.</td>
+</tr>
+<tr>
+    <td>Fluxo Principal</td>
+    <td>
+        1. O usuário acessa a tela de cadastro;<br>
+        2. O sistema solicita informações para o cadastro;<br>
+        3. O usuário preenche as informações de Nome completo, CPF, telefone, e-mail, senha;<br>
+        4. O usuário envia o formulário preenchido;<br>
+        5. O sistema valida as informações recebidas do usuário; e<br>
+        6. O sistema registra o usuário com sucesso.
+    </td>
+</tr>
+<tr>
+    <td>Fluxo Alternativo</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>Fluxo de Exceção</td>
+    <td>
+        Repetir os passos 1 a 4 do fluxo principal;<br>
+        5. O sistema não invalida as informações recebidas do usuário; e<br>
+        6. O sistema notifica o usuário sobre as informações inválidas;<br>
+        7. O sistema volta a solicitar as informações ao usuário.
+    </td>
+</tr>
+</table>
