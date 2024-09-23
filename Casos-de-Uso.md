@@ -50,6 +50,7 @@
 
 # Especificações
 
+## Realizar Cadastro
 <table border="1">
 <tr>
     <td><b>Caso de Uso</b></td>
@@ -108,6 +109,7 @@
 </tr>
 </table>
 
+## Realizar Login
 <table border="1">
     <tr>
         <td><b>Caso de Uso</b></td>
