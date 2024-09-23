@@ -90,13 +90,11 @@
     <td>Fluxo Alternativo</td>
     <td>
         <b>A1: Informações inválidas</b><br>
-        Repetir os passos 1 a 4 do fluxo principal;<br>
         5. O sistema não invalida as informações recebidas do usuário;<br>
         6. O sistema notifica o usuário sobre as informações inválidas;<br>
         7. O sistema volta a solicitar as informações ao usuário.<br><br>
         <p>
         <b>A2: CPF já cadastrado</b><br>
-        Repetir os passos 1 a 4 do fluxo principal;<br>
         5. O sistema identifica que o CPF do usuário já está cadastrado;<br>
         6. O sistema notifica alertando que já existe uma conta com esse CPF;<br>
         7. O sistema redireciona o usuário a tela de login.<br>
