@@ -363,7 +363,7 @@
             1. O usuário seleciona uma ação para agrupar;<br>
             2. O sistema solicita que o usuário nomeie o grupo;<br>
             3. O sistema cria o grupo e exibe na carteira.<br><br>
-            
+            <p>
             <b>A2: Visualização de Histórico</b><br>
             1. O usuário escolhe um período para visualizar o histórico;<br>
             2. O sistema exibe todas as transações realizadas no período selecionado.
@@ -424,11 +424,114 @@
             1. O usuário acessa a área de configuração de alertas;<br>
             2. O usuário define os critérios para alertas de alta/baixa de cotação e escolhe o meio de notificação (e-mail ou SMS);<br>
             3. O sistema salva e ativa os alertas.<br><br>
-            
+            <p>
             <b>A2: Sugestões Personalizadas</b><br>
             1. O usuário acessa as sugestões de compra/venda personalizadas;<br>
             2. O sistema apresenta ações que podem ser interessantes para o perfil do usuário, com base em seu histórico de negociações e comportamento 
             de mercado.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo de Exceção</td>
+        <td>
+            -
+        </td>
+    </tr>
+</table>
+
+## Simular Ações
+
+<table border="1">
+    <tr>
+        <td><b>Caso de Uso</b></td>
+        <td><b>Descrição</b></td>
+    </tr>
+    <tr>
+        <td>Identificador</td>
+        <td>UC_08 - Simular Ordens</td>
+    </tr>
+    <tr>
+        <td>Função</td>
+        <td>Permitir que o usuário simule ordens de compra e venda de ações sem comprometer seu saldo real.</td>
+    </tr>
+    <tr>
+        <td>Atores</td>
+        <td>Usuário, Sistema</td>
+    </tr>
+    <tr>
+        <td>Pré-Condições</td>
+        <td>O usuário deve estar autenticado no sistema.</td>
+    </tr>
+    <tr>
+        <td>Pós-Condições</td>
+        <td>O sistema exibe os resultados simulados das ordens de compra ou venda.</td>
+    </tr>
+    <tr>
+        <td>Fluxo Principal</td>
+        <td>
+            1. O usuário acessa a área de "Simulação de Ordens";<br>
+            2. O sistema exibe uma lista de ações disponíveis para negociação;<br>
+            3. O usuário seleciona a ação e define os parâmetros da simulação (quantidade de ações ou valor financeiro e tipo de ordem);<br>
+            4. O sistema processa a simulação de acordo com as condições de mercado atuais;<br>
+            5. O sistema exibe a ação na carteira com uma flag para diferenciá-la de ações reais;<br>
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo Alternativo</td>
+        <td>
+            -
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo de Exceção</td>
+        <td>
+           -
+        </td>
+    </tr>
+</table>
+
+## Exibir Guia do Iniciante
+
+<table border="1">
+    <tr>
+        <td><b>Caso de Uso</b></td>
+        <td><b>Descrição</b></td>
+    </tr>
+    <tr>
+        <td>Identificador</td>
+        <td>UC_09 - Guia do Usuário</td>
+    </tr>
+    <tr>
+        <td>Função</td>
+        <td>Permitir que o usuário faça o download do guia do usuário a partir de um botão na interface.</td>
+    </tr>
+    <tr>
+        <td>Atores</td>
+        <td>Usuário, Sistema</td>
+    </tr>
+    <tr>
+        <td>Pré-Condições</td>
+        <td>O usuário deve estar autenticado e a funcionalidade de download deve estar habilitada no sistema.</td>
+    </tr>
+    <tr>
+        <td>Pós-Condições</td>
+        <td>O usuário faz o download do guia do usuário para seu dispositivo.</td>
+    </tr>
+    <tr>
+        <td>Fluxo Principal</td>
+        <td>
+            1. O usuário acessa a interface de suporte ou ajuda do sistema;<br>
+            2. O sistema exibe um botão para o download do "Guia do Usuário";<br>
+            3. O usuário clica no botão de "Download do Guia do Usuário";<br>
+            4. O sistema processa o pedido de download;<br>
+            5. O sistema inicia o download do arquivo PDF com o guia do usuário para o dispositivo do usuário.
+            6. O usuário acessa o guia em PDF.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo Alternativo</td>
+        <td>
+            -
         </td>
     </tr>
     <tr>
