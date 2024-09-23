@@ -94,7 +94,7 @@
             1. O usuário insere informações em um formato inválido (ex: e-mail incorreto);<br>
             2. O sistema informa que os dados fornecidos estão incorretos;<br>
             3. O sistema solicita que o usuário corrija as informações e tente novamente.<br><br>
-            
+            <p>
             <b>A2: Alteração de Senha</b><br>
             1. O usuário seleciona a opção de alterar a senha;<br>
             2. O sistema solicita que o usuário insira o e-mail cadastrado para receber um link de alteração de senha;<br>
