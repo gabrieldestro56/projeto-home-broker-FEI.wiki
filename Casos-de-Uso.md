@@ -93,7 +93,8 @@
         Repetir os passos 1 a 4 do fluxo principal;<br>
         5. O sistema não invalida as informações recebidas do usuário;<br>
         6. O sistema notifica o usuário sobre as informações inválidas;<br>
-        7. O sistema volta a solicitar as informações ao usuário.<br><br>
+        7. O sistema volta a solicitar as informações ao usuário.<br>
+        <p>
         <b>A2: CPF já cadastrado</b><br>
         Repetir os passos 1 a 4 do fluxo principal;<br>
         5. O sistema identifica que o CPF do usuário já está cadastrado;<br>
@@ -152,12 +153,12 @@
             1. O usuário insere um e-mail/CPF ou senha incorretos;<br>
             2. O sistema informa que as credenciais estão incorretas;<br>
             3. O usuário é solicitado a tentar novamente.<br><br>
-            
+            <p>
             <b>A2: Bloqueio de Acesso</b><br>
             1. O usuário tenta fazer login e falha 5 vezes;<br>
             2. O sistema bloqueia o acesso do usuário;<br>
             3. O sistema envia um alerta por SMS ou e-mail informando sobre o bloqueio.<br><br>
-
+            <p>
             <b>A3: Recuperação de Senha</b><br>
             1. O usuário clica em "Esqueci minha senha";<br>
             2. O sistema solicita o e-mail cadastrado;<br>
