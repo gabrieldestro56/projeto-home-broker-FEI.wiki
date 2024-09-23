@@ -69,7 +69,7 @@
 </tr>
 <tr>
     <td>Pré-Condição</td>
-    <td>O usuário não pode ter um cadastro ativo no sistema.</td>
+    <td>O usuário não deve possuir um cadastro ativo no sistema.</td>
 </tr>
 <tr>
     <td>Pós-Condição</td>
