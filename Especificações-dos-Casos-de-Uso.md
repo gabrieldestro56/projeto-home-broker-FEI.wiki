@@ -283,7 +283,7 @@
     <tr>
         <td>Fluxo Principal</td>
         <td>
-            1. O usuário acessa a área de "Ordens de Compra" ou "Ordens de Venda";<br>
+            1. O usuário acessa a área de Ordens e escolhe uma ação;<br>
             2. O sistema solicita o tipo de ordem (compra ou venda);<br>
             3. O usuário escolhe entre enviar uma ordem a mercado, por quantidade, valor ou com gatilho;<br>
             4. O usuário preenche as informações necessárias (ações, quantidade, valor, etc.);<br>
@@ -306,9 +306,9 @@
             3. O sistema permite que o usuário altere as informações da ordem;<br>
             4. O usuário confirma as alterações e o sistema processa a modificação.<br><br>
             <p>
-            <b>A3: Consulta de Histórico</b><br>
-            1. O usuário seleciona a opção de consultar histórico;<br>
-            2. O sistema exibe o histórico de ordens de compra e venda realizadas.
+            <b>A3: Visualização de Histórico</b><br>
+            1. O usuário escolhe um período para visualizar o histórico;<br>
+            2. O sistema exibe todas as transações realizadas no período selecionado.
         </td>
     </tr>
     <tr>
@@ -319,4 +319,59 @@
     </tr>
 </table>
 
-## 
+## Gerenciar Carteira de Ações
+
+<table border="1">
+    <tr>
+        <td><b>Caso de Uso</b></td>
+        <td><b>Descrição</b></td>
+    </tr>
+    <tr>
+        <td>Identificador</td>
+        <td>UC_06 - Gerenciar Carteira de Ações</td>
+    </tr>
+    <tr>
+        <td>Função</td>
+        <td>Permitir que o usuário visualize e gerencie sua carteira de ações.</td>
+    </tr>
+    <tr>
+        <td>Atores</td>
+        <td>Usuário, Sistema</td>
+    </tr>
+    <tr>
+        <td>Pré-Condições</td>
+        <td>O usuário deve estar autenticado no sistema.</td>
+    </tr>
+    <tr>
+        <td>Pós-Condições</td>
+        <td>A carteira de ações é atualizada conforme as ações do usuário.</td>
+    </tr>
+    <tr>
+        <td>Fluxo Principal</td>
+        <td>
+            1. O usuário acessa a área de "Carteira de Ações";<br>
+            2. O sistema exibe a carteira atual do usuário, incluindo as ações e suas quantidades;<br>
+            3. O usuário visualiza a cotação atual das ações na carteira;<br>
+            4. O usuário utiliza o botão de "negócio rápido" para realizar uma operação em uma ação selecionada;<br>
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo Alternativo</td>
+        <td>
+            <b>A1: Agrupamento de Ações</b><br>
+            1. O usuário seleciona uma ação para agrupar;<br>
+            2. O sistema solicita que o usuário nomeie o grupo;<br>
+            3. O sistema cria o grupo e exibe na carteira.<br><br>
+            
+            <b>A2: Visualização de Histórico</b><br>
+            1. O usuário escolhe um período para visualizar o histórico;<br>
+            2. O sistema exibe todas as transações realizadas no período selecionado.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo de Exceção</td>
+        <td>
+            -
+        </td>
+    </tr>
+</table>
