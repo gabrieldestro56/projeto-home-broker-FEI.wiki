@@ -14,7 +14,7 @@
 </tr>
 <tr>
     <td>Atores</td>
-    <td>Usuário</td>
+    <td>Usuário, Sistema</td>
 </tr>
 <tr>
     <td>Pré-Condição</td>
@@ -73,7 +73,7 @@
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Usuário</td>
+        <td>Usuário, Sistema</td>
     </tr>
     <tr>
         <td>Pré-Condição</td>
@@ -179,6 +179,70 @@
             6. O sistema solicita que o usuário insira uma nova senha e a confirme;<br>
             7. O usuário insere e confirma a nova senha;<br>
             8. O sistema atualiza a senha e confirma o sucesso da operação.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo de Exceção</td>
+        <td>
+            -
+        </td>
+    </tr>
+</table>
+
+## Adicionar Fundos
+
+<table border="1">
+    <tr>
+        <td><b>Caso de Uso</b></td>
+        <td><b>Descrição</b></td>
+    </tr>
+    <tr>
+        <td>Identificador</td>
+        <td>UC_04 - Adicionar Fundos</td>
+    </tr>
+    <tr>
+        <td>Função</td>
+        <td>Permitir que o usuário adicione fundos à sua carteira utilizando cartões de débito ou crédito.</td>
+    </tr>
+    <tr>
+        <td>Atores</td>
+        <td>Usuário, Sistema</td>
+    </tr>
+    <tr>
+        <td>Pré-Condições</td>
+        <td>O usuário deve estar autenticado no sistema.</td>
+    </tr>
+    <tr>
+        <td>Pós-Condições</td>
+        <td>Os fundos são adicionados à carteira do usuário e o cartão de pagamento é salvo, se aplicável.</td>
+    </tr>
+    <tr>
+        <td>Fluxo Principal</td>
+        <td>
+            1. O usuário acessa a área de "Adicionar Fundos";<br>
+            2. O sistema solicita que o usuário insira o valor a ser adicionado;<br>
+            3. O usuário insere o valor desejado;<br>
+            4. O sistema solicita informações do cartão de pagamento (número do cartão, validade, CVV);<br>
+            5. O usuário insere as informações do cartão;<br>
+            6. O sistema processa a transação utilizando o cartão de pagamento;<br>
+            7. O sistema confirma a adição de fundos à carteira do usuário e pergunta se deseja salvar o cartão;<br>
+            8. O usuário opta por salvar o cartão para futuras transações;<br>
+            9. O sistema salva o cartão de pagamento na conta do usuário.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo Alternativo</td>
+        <td>
+            <b>A1: Cartão inválido</b><br>
+            1. O usuário insere informações de cartão inválidas;<br>
+            2. O sistema informa que os dados do cartão estão incorretos;<br>
+            3. O sistema solicita que o usuário revise as informações e tente novamente.<br><br>
+            <p>
+            <b>A2: Excluir ou Editar Cartão</b><br>
+            1. O usuário acessa a área de gerenciamento do cartão;<br>
+            2. O sistema exibe o cartão salvo;<br>
+            3. O usuário seleciona a opção de excluir ou editar o cartão;<br>
+            4. O sistema processa a exclusão ou edição conforme solicitado e confirma a operação.
         </td>
     </tr>
     <tr>
