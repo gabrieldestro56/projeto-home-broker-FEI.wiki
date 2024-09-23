@@ -266,7 +266,7 @@
     </tr>
     <tr>
         <td>Função</td>
-        <td>Permitir que o usuário envie, cancele, modifique e consulte ordens de compra e venda de ações.</td>
+        <td>Permitir que o usuário envie, cancele e modifique ordens de compra e venda de ações.</td>
     </tr>
     <tr>
         <td>Atores</td>
@@ -283,13 +283,14 @@
     <tr>
         <td>Fluxo Principal</td>
         <td>
-            1. O usuário acessa a área de Ordens e escolhe uma ação;<br>
+            1. O usuário acessa a área de Visualizar ações e escolhe uma ação;<br>
             2. O sistema solicita o tipo de ordem (compra ou venda);<br>
             3. O usuário escolhe entre enviar uma ordem a mercado, por quantidade, valor ou com gatilho;<br>
             4. O usuário preenche as informações necessárias (ações, quantidade, valor, etc.);<br>
-            5. O usuário confirma a ordem;<br>
-            6. O sistema processa a ordem e confirma o envio;<br>
-            7. O sistema permite que o usuário consulte o status da ordem e seu histórico.
+            5. O sistema emite um aviso caso o usuário esteja negociando no mercado fracionário;<br>
+            6. O usuário confirma a ordem;<br>
+            7. O sistema processa a ordem e confirma o envio;<br>
+            8. O sistema permite que o usuário consulte o status da ordem e seu histórico.
         </td>
     </tr>
     <tr>
@@ -366,6 +367,68 @@
             <b>A2: Visualização de Histórico</b><br>
             1. O usuário escolhe um período para visualizar o histórico;<br>
             2. O sistema exibe todas as transações realizadas no período selecionado.
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo de Exceção</td>
+        <td>
+            -
+        </td>
+    </tr>
+</table>
+
+## Visualizar Ações
+
+<table border="1">
+    <tr>
+        <td><b>Caso de Uso</b></td>
+        <td><b>Descrição</b></td>
+    </tr>
+    <tr>
+        <td>Identificador</td>
+        <td>UC_07 - Visualização das Ações</td>
+    </tr>
+    <tr>
+        <td>Função</td>
+        <td>Permitir que o usuário visualize informações das ações e configure alertas e personalizações.</td>
+    </tr>
+    <tr>
+        <td>Atores</td>
+        <td>Usuário, Sistema</td>
+    </tr>
+    <tr>
+        <td>Pré-Condições</td>
+        <td>O usuário deve estar autenticado no sistema.</td>
+    </tr>
+    <tr>
+        <td>Pós-Condições</td>
+        <td>O usuário tem acesso às informações das ações, alertas configurados e visualização personalizada.</td>
+    </tr>
+    <tr>
+        <td>Fluxo Principal</td>
+        <td>
+            1. O usuário acessa a área de "Visualização de Ações";<br>
+            2. O sistema exibe as informações das ações em uma grade, incluindo valor atual, abertura, fechamento anterior, máximo e mínimo;<br>
+            3. O sistema exibe gráficos intraday e históricos das ações selecionadas;<br>
+            4. O usuário personaliza a visualização das cotações, escolhendo filtros e métricas preferidas;<br>
+            5. O sistema permite que o usuário configure alertas de cotação via e-mail ou SMS;<br>
+            6. O sistema sugere compras e vendas personalizadas com base no perfil do usuário;<br>
+            7. O sistema exibe as maiores altas e baixas do mercado e inclui um botão de "negócio rápido" para essas ações;<br>
+            
+        </td>
+    </tr>
+    <tr>
+        <td>Fluxo Alternativo</td>
+        <td>
+            <b>A1: Configuração de Alertas</b><br>
+            1. O usuário acessa a área de configuração de alertas;<br>
+            2. O usuário define os critérios para alertas de alta/baixa de cotação e escolhe o meio de notificação (e-mail ou SMS);<br>
+            3. O sistema salva e ativa os alertas.<br><br>
+            
+            <b>A2: Sugestões Personalizadas</b><br>
+            1. O usuário acessa as sugestões de compra/venda personalizadas;<br>
+            2. O sistema apresenta ações que podem ser interessantes para o perfil do usuário, com base em seu histórico de negociações e comportamento 
+            de mercado.
         </td>
     </tr>
     <tr>
