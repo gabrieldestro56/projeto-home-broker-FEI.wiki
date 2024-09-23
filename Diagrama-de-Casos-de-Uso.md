@@ -109,8 +109,7 @@
     <tr>
         <td>Fluxo de Exceção</td>
         <td>
-            1. O sistema não consegue salvar as alterações devido a um erro técnico;<br>
-            2. O sistema exibe uma mensagem de erro e solicita que o usuário tente novamente mais tarde.
+            
         </td>
     </tr>
 </table>
