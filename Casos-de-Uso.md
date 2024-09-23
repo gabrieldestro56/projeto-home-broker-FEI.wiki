@@ -93,7 +93,7 @@
         Repetir os passos 1 a 4 do fluxo principal;<br>
         5. O sistema não invalida as informações recebidas do usuário;<br>
         6. O sistema notifica o usuário sobre as informações inválidas;<br>
-        7. O sistema volta a solicitar as informações ao usuário.<br>
+        7. O sistema volta a solicitar as informações ao usuário.<br><br>
         <p>
         <b>A2: CPF já cadastrado</b><br>
         Repetir os passos 1 a 4 do fluxo principal;<br>
