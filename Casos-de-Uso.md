@@ -42,7 +42,7 @@
 </tr>
 
 <tr>
-<td>Visualizar Guia do Iniciante</td><td>UC_08</td><td>RF47</td>
+<td>Exibir Guia do Iniciante</td><td>UC_08</td><td>RF47</td>
 </tr>
 
 <table>
