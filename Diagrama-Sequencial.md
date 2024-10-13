@@ -1,14 +1,14 @@
 ## UC-01 Realizar Cadastro
 
-![Blank board - Page 1](https://github.com/user-attachments/assets/ae20dbcb-0ba7-405c-80a7-2c5bb4136a25)
+![1](https://github.com/user-attachments/assets/ba4e162b-52ac-470f-8355-4cffeb918bb5)
 
 ## UC-02 Realizar Login
 
-![Blank board - Page 1 (1)](https://github.com/user-attachments/assets/e394d191-7138-47ab-a916-290ffae33772)
+![2](https://github.com/user-attachments/assets/79c1c6bc-39d1-4cc0-bcb8-514b0be31ab7)
 
 ## UC-03 Editar Dados do Perfil
 
-![Blank board - Page 1 (2)](https://github.com/user-attachments/assets/0b656d1d-1b02-451e-9dfc-ff8f1a6ce517)
+![image](https://github.com/user-attachments/assets/f9c085e3-ebf6-4009-b2d4-6e47ccad05b9)
 
 ## UC-04 Adicionar Fundos
 
@@ -28,9 +28,10 @@
 
 ## UC-08 Simular Ordens
 
-![Blank board - Page 1 (7)](https://github.com/user-attachments/assets/c76b0211-8d4f-4424-a744-6c503db3bb0a)
+![image](https://github.com/user-attachments/assets/c22688ca-c09a-4a28-be2a-92730df06590)
 
 ## UC-09 Guia do Usuário
 
-![Blank board - Page 1 (8)](https://github.com/user-attachments/assets/8b7f9e9b-64b7-486a-b061-add8c6201571)
+![image](https://github.com/user-attachments/assets/56e6dacd-3327-4bff-b6d2-2ff5836bf2f7)
+
 
