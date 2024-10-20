@@ -1,5 +1,5 @@
 ## Processo de Cadastro e Login
-![Projeto (3)](https://github.com/user-attachments/assets/d102576f-77a9-4618-a50c-bc3797473d80)
+![Projeto (3)](https://github.com/user-attachments/assets/904d48bd-cb31-4779-8155-b9a79146ce0a)
 
 
 
