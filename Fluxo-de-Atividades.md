@@ -1,5 +1,5 @@
 ## Processo de Cadastro e Login
-![Projeto (1)](https://github.com/user-attachments/assets/bd41ec06-2612-4364-80ab-d631ced73d7d)
+![Projeto (2)](https://github.com/user-attachments/assets/06facd55-bf5b-434a-a237-6c1d112d4e60)
 
 
 ## Processo de Edição Cadastral
