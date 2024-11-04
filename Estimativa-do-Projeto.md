@@ -1,1 +1,8 @@
-.
+![Cópia de Software Development Business Plan by Slidesgo (7)](https://github.com/user-attachments/assets/18244826-69cc-4a09-b02c-39993ac29fbc)
+![Cópia de Software Development Business Plan by Slidesgo (6)](https://github.com/user-attachments/assets/c85a99ee-0391-4f3d-abb0-413fb8e588ea)
+![Cópia de Software Development Business Plan by Slidesgo (5)](https://github.com/user-attachments/assets/05feac06-f188-4638-a9ba-939b34226f80)
+![Cópia de Software Development Business Plan by Slidesgo (4)](https://github.com/user-attachments/assets/ce641970-7a1d-4253-bd55-812c110fad9d)
+![Cópia de Software Development Business Plan by Slidesgo (3)](https://github.com/user-attachments/assets/91f30b92-6d9a-43d9-a355-e8feeab7b947)
+![Cópia de Software Development Business Plan by Slidesgo (2)](https://github.com/user-attachments/assets/5d13b701-3c8e-4a77-a76c-cb4cea98b075)
+![Cópia de Software Development Business Plan by Slidesgo (1)](https://github.com/user-attachments/assets/1353c8f9-ddd8-40b9-b2b8-48276a738235)
+![Cópia de Software Development Business Plan by Slidesgo](https://github.com/user-attachments/assets/5e1c89cc-0a98-4ae7-83bb-c9c2b71a3033)
